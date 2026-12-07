@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Paris Media Lab PML monogram</title>
+<desc id="desc">A custom geometric PML monogram in lime on graphite, combining a P-shaped frame with an M-like bridge motif.</desc>
+<path fill="#C3E64B" d="M16 14h15v92H16z"/>
+<path fill="#C3E64B" d="M31 14h35c22 0 35 12 35 31S88 76 66 76H47V61h19c13 0 20-5 20-16s-7-16-20-16H31z"/>
+<path fill="#C3E64B" d="M47 76h15v30H47z"/>
+<path fill="none" stroke="#C3E64B" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" d="M62 101V83l17 15 17-15v23"/>
+</svg>

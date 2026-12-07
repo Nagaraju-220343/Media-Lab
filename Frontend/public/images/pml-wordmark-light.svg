@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 144" role="img" aria-labelledby="title desc">
+<title id="title">PARIS MEDIA LAB — Light Background</title>
+<desc id="desc">Paris Media Lab custom PML monogram and wordmark for dark graphite backgrounds.</desc>
+<g transform="translate(4 4) scale(1.08)">
+<path fill="#C3E64B" d="M16 14h15v92H16z"/>
+<path fill="#C3E64B" d="M31 14h35c22 0 35 12 35 31S88 76 66 76H47V61h19c13 0 20-5 20-16s-7-16-20-16H31z"/>
+<path fill="#C3E64B" d="M47 76h15v30H47z"/>
+<path fill="none" stroke="#C3E64B" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" d="M62 101V83l17 15 17-15v23"/>
+</g>
+<text x="154" y="68" fill="#131312" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="1.2">PARIS MEDIA LAB</text>
+<path d="M156 86h38" stroke="#C3E64B" stroke-width="3"/>
+<text x="156" y="111" fill="#45443F" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing=".3">Innovating Experiences with purpose</text>
+</svg>

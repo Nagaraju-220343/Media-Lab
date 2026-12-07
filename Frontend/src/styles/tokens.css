@@ -1,0 +1,86 @@
+/* ==========================================================================
+   PARIS MEDIA LAB — DESIGN TOKENS
+   Source of truth: /design.md (Version 1.0, Approved visual direction)
+   Palette: Warm Graphite & Lime
+   ========================================================================== */
+
+:root {
+  /* Colour System — Warm Graphite & Lime */
+  --pml-bg: #131312;
+  --pml-bg-secondary: #1a1a18;
+  --pml-surface: #232321;
+  --pml-border: #33332f;
+
+  --pml-text-primary: #efeee9;
+  --pml-text-secondary: #a9a79f;
+
+  --pml-accent: #c3e64b;
+  --pml-accent-hover: #d1ee6e;
+  --pml-accent-active: #a9c93b;
+  --pml-accent-text: #c3e64b;
+
+  --pml-contrast-bg: #cfcdc4;
+  --pml-contrast-text: #131312;
+  --pml-contrast-text-secondary: #45443f;
+
+  /* Typography */
+  --pml-font-display: var(--font-bricolage-grotesque), system-ui, sans-serif;
+  --pml-font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+
+  /* Type Scale (Fluid clamp aligned with design.md Section 4) */
+  --pml-text-hero: clamp(2.5rem, 1.8rem + 3.1vw, 5.5rem); /* 40px -> 88px */
+  --pml-text-section: clamp(2rem, 1.5rem + 1.9vw, 3.75rem); /* 32px -> 60px */
+  --pml-text-subheading: clamp(1.375rem, 1.2rem + 0.65vw, 2rem); /* 22px -> 32px */
+  --pml-text-body: clamp(1rem, 0.98rem + 0.15vw, 1.125rem); /* 16px -> 18px */
+  --pml-text-label: clamp(0.75rem, 0.72rem + 0.12vw, 0.875rem); /* 12px -> 14px */
+  --pml-text-ui: clamp(0.875rem, 0.85rem + 0.15vw, 1rem); /* 14px -> 16px */
+
+  /* Spacing Scale (4px base) */
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-6: 1.5rem; /* 24px */
+  --space-8: 2rem; /* 32px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-16: 4rem; /* 64px */
+  --space-20: 5rem; /* 80px */
+  --space-24: 6rem; /* 96px */
+
+  /* Layout & Containers */
+  --pml-container-max: 80rem; /* 1280px (within 1200--1320px range) */
+  --pml-gutter-mobile: var(--space-4);
+  --pml-gutter-tablet: var(--space-8);
+  --pml-gutter-desktop: var(--space-12);
+
+  /* Motion Timing (design.md v1.1 Section 8) */
+  --pml-duration-ui: 200ms; /* 160--240ms */
+  --pml-duration-reveal: 550ms; /* 400--700ms */
+  --pml-stagger-interval: 80ms; /* 60--120ms */
+  --pml-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --pml-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Radius */
+  --pml-radius-sm: 0.25rem; /* 4px */
+  --pml-radius-md: 0.5rem; /* 8px */
+}
+
+:root[data-theme="light"] {
+  --pml-bg: #efeee9;
+  --pml-bg-secondary: #e6e4dd;
+  --pml-surface: #dbd8cf;
+  --pml-border: #c5c2b7;
+
+  --pml-text-primary: #131312;
+  --pml-text-secondary: #52514a;
+
+  --pml-accent: #c3e64b;
+  --pml-accent-hover: #b4d936;
+  --pml-accent-active: #9ec225;
+  --pml-accent-text: #628208;
+
+  --pml-contrast-bg: #dedcd3;
+  --pml-contrast-text: #131312;
+  --pml-contrast-text-secondary: #45443f;
+}
